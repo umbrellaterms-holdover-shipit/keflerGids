@@ -10,7 +10,7 @@
 Run `start.ps1` from PowerShell using **dot-sourcing** (`. `) so that the virtual environment stays active in your current terminal session:
 
 ```powershell
-.\src\bootstrap\start.ps1
+. .\src\bootstrap\start.ps1
 ```
 
 Once that finishes, run this to actually start the app
