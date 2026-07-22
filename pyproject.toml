@@ -1,0 +1,22 @@
+[project]
+name = "keflerGids"
+version = "0.1.0"
+description = "A Python project for the keflerGids project"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "PyGame>=2.6.1",
+    "pysdl2-dll>=2.32.10"
+]
+
+[project.optional-dependencies]
+reproduction = [
+    "tomlkit>=0.15.1"
+]
+
+[project.scripts]
+kefler = "keflercli.main:entrypoint"
+
+[tools.setuptools.packages.find]
+where = ["src"]
+include = ["kefler*", "EMDRemember"]
