@@ -6,7 +6,8 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "PyGame>=2.6.1",
-    "pysdl2-dll>=2.32.10"
+    "pysdl2-dll>=2.32.10",
+    "pyyaml>=6.0.3"
 ]
 
 [project.optional-dependencies]
