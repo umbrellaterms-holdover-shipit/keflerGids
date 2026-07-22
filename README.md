@@ -13,6 +13,13 @@ Run `start.ps1` from PowerShell using **dot-sourcing** (`. `) so that the virtua
 .\src\bootstrap\start.ps1
 ```
 
+Once that finishes, run this to actually start the app
+
+`python -m src.EMDRemember.ui`
+
+Press escape to exit, if the scale looks weird, try adjusting the screen size settings in `config/EMDRemember.yaml`
+
+You can also modify the message texts from here
 
 ---
 
@@ -25,7 +32,7 @@ If PowerShell blocks execution with a message stating that *`script execution is
 This allows local scripts to run **only for your current PowerShell window** and will automatically reset when you close the window.
 
 ```powershell
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
 
 ```
 
@@ -38,7 +45,7 @@ After running this command, invoke `. .\src\bootstrap\start.ps1` again.
 This permanently enables execution of local scripts for your Windows user account across all PowerShell sessions. It does **not** require Administrator privileges.
 
 ```powershell
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope CurrentUser
 
 ```
 
@@ -57,3 +64,4 @@ If you ever need to reactivate the virtual environment manually without re-runni
 ```
 
 However, `start.ps1` is idempotent (meaning it does nothing if there's nothing to do), so you can generally just use it whenever you use the system
+
